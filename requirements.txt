@@ -1,5 +1,6 @@
-tensorflow
+tensorflow==2.21.0
 streamlit
 numpy
 pandas
 scikit-learn
+h5py
